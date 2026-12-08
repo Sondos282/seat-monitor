@@ -17,3 +17,4 @@ jobs:
       - run: python seat_check.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
