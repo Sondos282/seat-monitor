@@ -66,7 +66,7 @@ def main():
             found = True
             seats = sec.get("seatsAvailable", 0)
             print(f"{subject} {number} CRN {crn}: {seats} seats open")
-            if seats >= 0:
+            if seats > 0:
                 notify(f"{subject} {number} (CRN {crn}) has {seats} seat(s) open. Register now!")
         if not found:
             print(f"CRN {crn} not found - check the subject code and term")
